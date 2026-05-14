@@ -1,0 +1,227 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmetique Bio by Ayette</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="shortcut icon" href="./images/logo.jpg ">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+   
+        
+        <nav>
+            
+            <nav class="navigation">
+                <!-- Logo -->
+                <a href="#" class="logo">
+                    <img src="images/logo2.png" alt="Logo"/>
+                </a>
+                
+                <!-- Search Form -->
+                <form action="search-box" method="GET">
+                    <input type="text" name="search" placeholder="Search product here" required>
+                    <button type="submit">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+            
+                <!-- Navigation Buttons -->
+                <div class="nav-btns">
+                    <!-- User -->
+                    <a href="#" class="nav-user">
+                        <i class="fa-regular fa-user"></i>
+                    </a>
+                    
+                    <!-- Cart -->
+                    <a href="#" class="nav-cart">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+                </div>
+            </nav>
+            <section id="main">
+                <!-- Text Section -->
+                <div class="main-text">
+                    <span>New Collection</span>
+                    <h1>E-commerce <font>Beauty Products</font></h1>
+                    <a href="#">Shop Now</a>
+                </div>
+        
+        <div class="main-img">
+            <img src="images/main.jpg" alt="Beauty Products Collection">
+        </div>
+        <ul>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#produits">Produits</a></li>
+            <li><a href="#promotions">Promotions</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#panier">Panier</a></li>
+        </ul>
+    </section>
+  
+    <main>
+        <section id="produits">
+            <h2>Nos Produits</h2>
+            <div class="categories">
+                <button onclick="showSection('femmes')">Femmes</button>
+                <button onclick="showSection('hommes')">Hommes</button>
+            </div>
+            <div id="femmes" class="hidden">
+                <h3>Produits pour Femmes</h3>
+                <ul>
+                    <li>Cheveux - <button onclick="showDetails('cheveuxFemmes')">Voir détails</button></li>
+                    <li>Visage - <button onclick="showDetails('visageFemmes')">Voir détails</button></li>
+                    <li>Corps - <button onclick="showDetails('corpsFemmes')">Voir détails</button></li>
+                </ul>
+                <div id="cheveuxFemmes" class="hidden ">
+                    <h4>Soin des Cheveux</h4>
+                    <img src="images/soin cheveux.jpg" alt="Soin des Cheveux">
+                    <p>Produits pour cheveux secs, abîmés, et gras. 15ml.</p>
+                    <p><strong>Prix original: 153 TND</strong></p>
+                    <button class="and-to-cart" data-name="soin cheveux" data-price="153">Ajouter au panier</button>
+
+                    <h4>Shampooing Cheveux Secs</h4>
+                    <img src="images/shompooing secs.webp" alt="Shampooing Cheveux Secs">
+                    <p>Produits pour cheveux secs. 100ml.</p>
+                    <p><strong>Prix original: 95 TND</strong></p>
+                    <button class="and-to-cart" data-name="shampooing secs" data-price="95">Ajouter au panier</button>
+
+                    <h4>Huile pour Cheveux Gras</h4>
+                    <img src="images/cheveux gras.png" alt="Huile pour Cheveux Gras">
+                    <p>Produits pour cheveux gras. 100ml.</p>
+                    <p><strong>Prix original: 65 TND</strong></p>
+                    <button class="and-to-cart" data-name="cheveux gras" data-price="65">Ajouter au panier</button>
+                </div>
+                <div id="visageFemmes" class="hidden">
+                    <h4>Soin du Visage</h4>
+                    <img src="images/soin visage.webp" alt="Soin du Visage">
+                    <p>Produits pour peau grasse, sèche, et sensible. 100ml.</p>
+                    <p><strong>Prix original: 55 TND</strong></p>
+                    <button class="and-to-cart" data-name="soin visage" data-price="55">Ajouter au panier</button>
+
+                    <h4>Soin Visage Grasse et Mixte</h4>
+                    <img src="images/p grasse et mixte.jpg" alt="Soin Visage Grasse et Mixte">
+                    <p>Produits pour peau grasse et mixte. 100ml.</p>
+                    <p><strong>Prix original: 75 TND</strong></p>
+                    <button class="and-to-cart" data-name="produits grasse et mixte" data-price="75">Ajouter au panier</button>
+
+                    <h4>Soin Visage Sec</h4>
+                    <img src="images/p séche.webp" alt="Soin Visage Sec">
+                    <p>Produits pour peau sèche. 50ml.</p>
+                    <p><strong>Prix original: 60 TND</strong></p>
+                    <button class="and-to-cart" data-name="soin visage sec" data-price="60">Ajouter au panier</button>
+                </div>
+
+                <div id="corpsFemmes" class="hidden">
+                    <h4>Soin du Corps</h4>
+                    <img src="images/soin corps.jpeg" alt="Soin du Corps">
+                    <p>Crème corps hydratante. 200ml.</p>
+                    <p><strong>Prix original: 150 TND</strong></p>
+                    <button class="and-to-cart" data-name="soin corps" data-price="150">Ajouter au panier</button>
+                </div>
+            </div>
+            <div id="hommes" class="hidden">
+                <h3>Produits pour Hommes</h3>
+                <ul>
+                    <li>Cheveux - <button onclick="showDetails('cheveuxHommes')">Voir détails</button></li>
+                    <li>Visage - <button onclick="showDetails('visageHommes')">Voir détails</button></li>
+                    <li>Barbe - <button onclick="showDetails('barbeHommes')">Voir détails</button></li>
+                </ul>
+                <div id="cheveuxHommes" class="hidden">
+                    <h4>Soin des Cheveux</h4>
+                    <img src="images/soin cheveus h.jpg" alt="Soin des Cheveux Hommes">
+                    <p>Produits pour cheveux secs et cassants. 200ml.</p>
+                    <p><strong>Prix original: 65 TND</strong></p>
+                    <button class="and-to-cart" data-name="soin cheveux homme" data-price="65">Ajouter au panier</button>
+
+                    <h4>Soin des Cheveux Gras</h4>
+                    <img src="images/cheveux grasse h.jpg" alt="Soin des Cheveux Gras Hommes">
+                    <p>Produits pour cheveux gras. 100ml.</p>
+                    <p><strong>Prix original: 70 TND</strong></p>
+                    <button class="and-to-cart" data-name="soin cheveux gras homme" data-price="70">Ajouter au panier</button>
+                </div>
+                <div id="visageHommes" class="hidden">
+                    <h4>Soin Visage</h4>
+                    <img src="images/soin visage h.jpg" alt="Soin Visage Hommes">
+                    <p>Soin visage pour hommes. 100ml.</p>
+                    <p><strong>Prix original: 75 TND</strong></p>
+                    <button class="and-to-cart" data-name="soin visage homme" data-price="75">Ajouter au panier</button>
+
+                    <h4>Soin Hydratant</h4>
+                    <img src="images/hydratant h.webp" alt="Soin Hydratant Hommes">
+                    <p>Crème hydratante pour hommes. 100ml.</p>
+                    <p><strong>Prix original: 50 TND</strong></p>
+                    <button class="and-to-cart" data-name="soin hydratant homme" data-price="50">Ajouter au panier</button>
+                </div>
+                <div id="barbeHommes" class="hidden">
+                    <h4>Soin de la Barbe</h4>
+                    <img src="images/soin de barbe.jpg" alt="Soin de la Barbe">
+                    <p>Produits pour barbe épaisse, hydratation, et entretien. 100ml.</p>
+                    <p><strong>Prix original: 120 TND</strong></p>
+                    <button class="and-to-cart" data-name="soin de barbe" data-price="120">Ajouter au panier</button>
+                </div>
+            </div>
+        </section>
+        <section id="promotions">
+            <h2>Nos Promotions</h2>
+            <p><strong>Shampooing Bio pour Cheveux Secs</strong> - <span>140 TND (promo)</span></p>
+            <p><strong>Huile Bio pour Cheveux et Visage</strong> - <span>85 TND (promo)</span></p>
+            <p><strong>Huile de Barbe Bio</strong> - <span>70 TND (promo)</span></p>
+        </section>
+        <section id="panier">
+            <h2>Mon Panier</h2>
+            <ul id="cart-items"></ul>
+            <p id="total-price">Total: 0 TND</p>
+            <button id="checkout">Passer à la caisse</button>
+        </section>
+        <section id="contact">
+            <h2>Contactez-nous</h2>
+            <form id="contact-form"><label for="name">Nom:</label>
+                <input type="text" id="name" name="name" required><br>
+        
+                <label for="prénom">Prénom:</label>
+                <input type="text" id="prénom" name="prénom" required><br>
+        
+                <label for="ville">Ville:</label>
+                <input type="text" id="ville" name="ville" required><br>
+        
+                <label for="code-postal">Code postal:</label>
+                <input type="number" id="code-postal" name="code-postal" required><br>
+        
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br>
+        
+                <label for="telephone">Téléphone:</label>
+                <input type="tel" id="telephone" name="telephone" maxlength="8" required><br>
+        
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea><br>
+        
+                <button type="submit">Envoyer commande</button>
+            </form>
+        </section>
+        <footer class="footer" role="contentinfo" itemscope itemtype="http://schema.org/WPFooter">
+            <div class="social" role="navigation" aria-labelledby="social-heading">
+              <h3 id="social-heading" class="sr-only">Follow us on social media</h3>
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" aria-label="Mastodon"><i class="fa-brands fa-mastodon"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <hr class="footer-break">
+            <ul class="footer-links" role="navigation" aria-labelledby="footer-links-heading">
+              <h3 id="footer-links-heading" class="sr-only">Footer Links</h3>
+              <li><a href="#">Site Home</a></li>
+              <li><a href="#">Playground</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Sitemap</a></li>
+              <li><a href="#">Contents</a></li>
+            </ul>
+            <p class="copyright">Cosmetique Bio © 2024
+                CopyRight Eya </p>
+          </footer>
+               
+</body>
+</html>
